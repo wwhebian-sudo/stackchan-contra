@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# stackchan-contra
+
+8-stage retro NES-style Contra firmware for **StackChan** controlled with **M5StickC Plus**.
+
+- **Hardware / Platform**: StackChan + M5StickC Plus
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # StackChan Contra（魂斗罗全 8 关完整版）
 
 ![StackChan Contra Cover](docs/cover.jpg)
